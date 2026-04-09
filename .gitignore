@@ -1,0 +1,40 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+~*
+
+# IDE files
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Configuration files with sensitive data
+config/db.php
+
+# Uploads directory
+uploads/*
+!uploads/.gitkeep
+
+# Test files
+temp_hash.txt
+*.session.sql
+
+# Cache/compiled files
+*.cache
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
